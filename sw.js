@@ -6,7 +6,7 @@ const MAX = 150
 
 self.addEventListener('install', () => self.skipWaiting())
 self.addEventListener('activate', (e) => e.waitUntil((async () => {
-  for (const k of await caches.keys()) if (k !== CACHE) await caches.delete(k)
+  for (const k of await caches.keys()) if (k.startsWith('skmes-shell-') && k !== CACHE) await caches.delete(k)   // аватарки и медиа лежат в своих кэшах
   await self.clients.claim()
 })()))
 
