@@ -1,6 +1,6 @@
 # SKmes
 
-[Открыть SKmes](https://sisiyo-gif.github.io/skmes-web/)
+[Открыть SKmes](https://helper-ru.github.io/skmes-site/)
 
 Вход через Google с тем же аккаунтом, что на телефоне. Для перехода со старого Android-клиента открой сайт на телефоне, войди и выбери «Профиль» → «Скачать SKmes для Android». Установи APK поверх текущего приложения.
 
