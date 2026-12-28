@@ -26,7 +26,9 @@ self.addEventListener('fetch', (e) => {
 
   if (req.mode === 'navigate') {
     e.respondWith((async () => {
-      const page = new URL('./', self.registration.scope).href
+      // карта группы и страница входа открываются своими адресами — под адресом приложения их не сохраняем
+      const root = new URL('./', self.registration.scope), own = url.pathname === root.pathname || url.pathname === root.pathname + 'index.html'
+      const page = own ? root.href : url.origin + url.pathname
       try {
         // медленная сеть — через 3 с показываем сохранённую версию, свежая подтянется в фоне
         const net = fetch(req)
