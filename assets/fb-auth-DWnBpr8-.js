@@ -1,0 +1,1 @@
+import"./index.esm-da8LXvTN.js";import{c as i}from"./google-login-BQbcxYs5.js";import{G as e,s as m,g as o}from"./index-c92d61ad-IPJ2rB9b.js";import{i as t}from"./index.esm2017-DtoaRKzQ.js";const n=o(t(i));export{e as GoogleAuthProvider,n as auth,m as signInWithCredential};
